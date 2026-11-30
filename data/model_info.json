@@ -1,0 +1,11 @@
+{
+  "name": "GPT-2 small",
+  "params": 124439808,
+  "layers": 12,
+  "heads": 12,
+  "dModel": 768,
+  "dHead": 64,
+  "dMLP": 3072,
+  "vocab": 50257,
+  "context": 1024
+}

@@ -1,0 +1,73 @@
+/* Design tokens: colours sampled from the project logo (blue → teal → green) */
+:root {
+  /* Brand gradient */
+  --blue-900: #143a8c;
+  --blue-700: #1f4fb5;
+  --blue-500: #2b6fd6;
+  --blue-300: #8fb4ec;
+  --blue-100: #e3edfb;
+  --teal-700: #1d7690;
+  --teal-500: #2a93a8;
+  --teal-300: #8fd0db;
+  --teal-100: #e0f3f6;
+  --green-700: #22895f;
+  --green-500: #3dbe8b;
+  --green-300: #9fe0c4;
+  --green-100: #e2f6ec;
+  --slate-500: #7b8aa3;   /* network lines in the logo */
+
+  --brand-gradient: linear-gradient(90deg, var(--blue-700), var(--teal-500) 50%, var(--green-500));
+
+  /* Stage colours */
+  --stage-1: var(--blue-500);
+  --stage-1-soft: var(--blue-100);
+  --stage-2: var(--teal-500);
+  --stage-2-soft: var(--teal-100);
+  --stage-3: var(--green-500);
+  --stage-3-soft: var(--green-100);
+  --stage-4: #6b5fd3;
+  --stage-4-soft: #ecebfb;
+
+  /* Neutrals */
+  --bg: #f3f5f9;
+  --surface: #ffffff;
+  --surface-2: #f7f9fc;
+  --border: #dfe5ee;
+  --border-strong: #c5cfdd;
+  --text: #17223b;
+  --text-2: #4a5872;
+  --text-3: #7a879e;
+
+  /* Semantic */
+  --real: #14866d;
+  --real-bg: #dff5ee;
+  --illus: #a15c07;
+  --illus-bg: #fdf0dc;
+  --danger: #c43d4b;
+  --warn: #d48a1c;
+
+  /* Type */
+  --font: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --mono: "Cascadia Code", "JetBrains Mono", "Consolas", ui-monospace, monospace;
+  --fs-xs: 12px;
+  --fs-sm: 13.5px;
+  --fs-md: 15.5px;
+  --fs-lg: 18px;
+  --fs-xl: 24px;
+  --fs-2xl: 34px;
+  --fs-3xl: 48px;
+
+  /* Shape */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --shadow-sm: 0 1px 2px rgba(20, 40, 80, .06), 0 1px 3px rgba(20, 40, 80, .06);
+  --shadow-md: 0 4px 14px rgba(20, 40, 80, .08), 0 1px 3px rgba(20, 40, 80, .06);
+  --shadow-lg: 0 18px 48px rgba(20, 40, 80, .14);
+
+  --topbar-h: 64px;
+  --sidebar-w: 270px;
+  --pager-h: 64px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}

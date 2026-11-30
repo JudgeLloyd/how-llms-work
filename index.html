@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inside the Machine: How an LLM Reads, Thinks &amp; Writes</title>
+  <meta name="description" content="An interactive, step-by-step visual explanation of how large language models work." />
+  <link rel="icon" href="assets/logo.webp" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Home">
+      <img src="assets/logo.webp" alt="" class="brand-logo" />
+      <span class="brand-text">
+        <strong>Inside the Machine</strong>
+        <small>How an LLM reads, thinks &amp; writes</small>
+      </span>
+    </a>
+    <nav class="stage-nav" id="stage-nav" aria-label="Pipeline stages"></nav>
+    <div class="topbar-tools">
+      <button class="icon-btn" id="btn-sentence" title="Change the example sentence" aria-label="Change the example sentence">✎</button>
+      <button class="icon-btn" id="btn-glossary" title="Glossary" aria-label="Open glossary">Aa</button>
+      <button class="icon-btn" id="btn-menu" title="Sections" aria-label="Toggle section list">☰</button>
+    </div>
+  </header>
+  <div class="progress-rail" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="All sections"></aside>
+    <main id="view" class="view" tabindex="-1"></main>
+  </div>
+
+  <footer class="pager" id="pager"></footer>
+
+  <!-- Glossary drawer -->
+  <div class="drawer" id="glossary" hidden>
+    <div class="drawer-head">
+      <h2>Glossary</h2>
+      <button class="icon-btn" data-close aria-label="Close glossary">✕</button>
+    </div>
+    <input type="search" id="glossary-search" placeholder="Search terms…" aria-label="Search glossary" />
+    <dl id="glossary-list"></dl>
+  </div>
+
+  <!-- Sentence modal -->
+  <dialog id="sentence-dialog">
+    <form method="dialog">
+      <h2>Your sentence</h2>
+      <p>This sentence travels through the whole model with you. Every section uses it. Try one of your own!</p>
+      <input id="sentence-input" maxlength="140" autocomplete="off" />
+      <div class="chip-row" id="sentence-presets"></div>
+      <menu>
+        <button value="cancel" class="btn ghost">Cancel</button>
+        <button value="ok" class="btn primary" id="sentence-save">Use this sentence</button>
+      </menu>
+    </form>
+  </dialog>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
